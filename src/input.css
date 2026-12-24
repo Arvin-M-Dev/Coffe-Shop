@@ -3,6 +3,8 @@
 @tailwind utilities;
 
 @layer components {
+
+      
   .shopSubmenu {
     @apply mt-3 hidden flex-col list-disc gap-y-3 items-start pr-7 text-zinc-600 dark:text-white;
   }
@@ -88,6 +90,11 @@
     @apply absolute inset-0 rounded-2xl;
     background: linear-gradient(270deg, rgba(0, 0, 0, 0.6) 33.85%, rgba(0, 0, 0, 0.1) 100%);
   }
+
+  .swiper-button-prev-custom,
+.swiper-button-next-custom{
+  @apply flex-center size-11 rounded-full bg-white text-zinc-700 hover:bg-gray-300 hover:text-zinc-700 dark:bg-zinc-700 dark:text-white hover:dark:bg-white hover:dark:text-zinc-700 transition-colors cursor-pointer shadow-normal;
+}
 }
 
 @layer base {

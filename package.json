@@ -3,7 +3,6 @@
     "tailwindcss": "^3.4.19"
   },
   "scripts": {
-    "build" : "npx tailwindcss -i ./src/input.css -o ./public/styles/app.css --watch --poll"
+    "build": "npx tailwindcss -i ./src/input.css -o ./public/styles/app.css --watch --poll"
   }
-
 }

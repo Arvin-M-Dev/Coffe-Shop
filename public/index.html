@@ -8,6 +8,9 @@
     <title>Coffee Shop</title>
     <link href="./styles/app.css" rel="stylesheet">
     <link href="/public/images/fav-icon.png" rel="icon" type="image/png">
+    <link rel="stylesheet" href="./styles/swiper-bundle.min.css">
+
+
 </head>
 
 <body class="font-Dana bg-gray-100 dark:bg-zinc-800 select-none ">
@@ -599,7 +602,7 @@
                 <!-- Products Header -->
                 <div class="flex items-end justify-between mb-5 md:mb-12">
                     <div>
-                    <!-- Products title -->
+                        <!-- Products title -->
                         <h3 class="section-title">جدیدترین محصولات</h3>
                         <p class="section-subtitle">فرآوری شده از دانه قهوه</p>
                     </div>
@@ -622,12 +625,12 @@
                             <img src="/public/images/products/p1.png" alt="p 1" class="size-32 mx-auto md:size-max">
                         </div>
                         <!-- Box Main -->
-                            <!-- Box Title -->
+                        <!-- Box Title -->
                         <h5
                             class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
                             قهوه
                             ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
-                            <!-- Box Prices -->
+                        <!-- Box Prices -->
                         <div class="flex items-center gap-x-2 md:gap-x-2.5">
                             <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
                                 <span class="font-DanaDemiBold md:text-xl">154,000</span>
@@ -790,11 +793,11 @@
                             class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
                             قهوه
                             ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
-                            <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
-                                <span class="font-DanaDemiBold md:text-xl">154,000</span>
-                                <span class="text-sm tracking-tighter">تومان</span>
-                            </div>
-                            <!-- Box Footer -->
+                        <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
+                            <span class="font-DanaDemiBold md:text-xl">154,000</span>
+                            <span class="text-sm tracking-tighter">تومان</span>
+                        </div>
+                        <!-- Box Footer -->
                         <div class="flex items-center justify-between mt-2.5">
                             <!-- Box Links -->
                             <div class="flex items-center gap-x-2.5 md:gap-x-3">
@@ -938,11 +941,11 @@
                             class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
                             قهوه
                             ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
-                            <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
-                                <span class="font-DanaDemiBold md:text-xl">154,000</span>
-                                <span class="text-sm tracking-tighter">تومان</span>
-                            </div>
-                            <!-- Box Footer -->
+                        <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
+                            <span class="font-DanaDemiBold md:text-xl">154,000</span>
+                            <span class="text-sm tracking-tighter">تومان</span>
+                        </div>
+                        <!-- Box Footer -->
                         <div class="flex items-center justify-between mt-2.5">
                             <!-- Box Links -->
                             <div class="flex items-center gap-x-2.5 md:gap-x-3">
@@ -1025,7 +1028,7 @@
                     </div>
                 </div>
                 <!-- Products Banners -->
-                 <div class="flex flex-col lg:flex-row items-center gap-5 my-20">
+                <div class="flex flex-col lg:flex-row items-center gap-5 my-20">
                     <!-- Banner Right -->
                     <div class="banner banner--right">
                         <div class="z-20">
@@ -1042,41 +1045,620 @@
                             <!-- Banner title -->
                             <h5 class="leading-6 text-2xl md:text-4xl font-DanaDemiBold">پودر های فوری</h5>
                             <!-- Banner subtitle -->
-                            <p class="leading-6 md:font-DanaMedium md:text-xl mt-4 md:mt-[28px]">نسکافه ، هات چاکلت ، ماسالا</p>
+                            <p class="leading-6 md:font-DanaMedium md:text-xl mt-4 md:mt-[28px]">نسکافه ، هات چاکلت ،
+                                ماسالا</p>
                         </div>
                         <div class="banner--cover"></div>
                     </div>
-                 </div>
-                 <!-- Products Category -->
-                  <div class="flex flex-wrap items-start justify-center gap-y-[34px] gap-x-[29px] md:gap-x-16 mb-20">
-                    <a href="#" class="h-auto w-[100px] md:w-[200px] text-center flex flex-col items-center gap-y-1.5 md:gap-y-2.5">
+                </div>
+                <!-- Products Category -->
+                <div class="flex flex-wrap items-start justify-center gap-y-[34px] gap-x-[29px] md:gap-x-16">
+                    <a href="#"
+                        class="h-auto w-[100px] md:w-[200px] text-center flex flex-col items-center gap-y-1.5 md:gap-y-2.5">
                         <img src="/public/images/categories/category1.png" alt="Category 1" class="size-full">
-                        <p class="text-zinc-700 dark:text-white font-DanaDemiBold text-sm md:text-xl">قهوه دمی و اسپرسو</p>
+                        <p class="text-zinc-700 dark:text-white font-DanaDemiBold text-sm md:text-xl">قهوه دمی و اسپرسو
+                        </p>
                     </a>
-                    <a href="#" class="h-auto w-[100px] md:w-[200px] text-center flex flex-col items-center gap-y-1.5 md:gap-y-2.5">
+                    <a href="#"
+                        class="h-auto w-[100px] md:w-[200px] text-center flex flex-col items-center gap-y-1.5 md:gap-y-2.5">
                         <img src="/public/images/categories/category2.png" alt="Category 2" class="size-full">
-                        <p class="text-zinc-700 dark:text-white font-DanaDemiBold text-sm md:text-xl">لوازم جانبی و تجهیزات</p>
+                        <p class="text-zinc-700 dark:text-white font-DanaDemiBold text-sm md:text-xl">لوازم جانبی و
+                            تجهیزات</p>
                     </a>
-                    <a href="#" class="h-auto w-[100px] md:w-[200px] text-center flex flex-col items-center gap-y-1.5 md:gap-y-2.5">
+                    <a href="#"
+                        class="h-auto w-[100px] md:w-[200px] text-center flex flex-col items-center gap-y-1.5 md:gap-y-2.5">
                         <img src="/public/images/categories/category3.png" alt="Category 3" class="size-full">
                         <p class="text-zinc-700 dark:text-white font-DanaDemiBold text-sm md:text-xl">اسپرسو ساز</p>
                     </a>
-                    <a href="#" class="h-auto w-[100px] md:w-[200px] text-center flex flex-col items-center gap-y-1.5 md:gap-y-2.5">
+                    <a href="#"
+                        class="h-auto w-[100px] md:w-[200px] text-center flex flex-col items-center gap-y-1.5 md:gap-y-2.5">
                         <img src="/public/images/categories/category4.png" alt="Category 4" class="size-full">
                         <p class="text-zinc-700 dark:text-white font-DanaDemiBold text-sm md:text-xl">پک تستر قهوه</p>
                     </a>
-                    <a href="#" class="h-auto w-[100px] md:w-[200px] text-center flex flex-col items-center gap-y-1.5 md:gap-y-2.5">
+                    <a href="#"
+                        class="h-auto w-[100px] md:w-[200px] text-center flex flex-col items-center gap-y-1.5 md:gap-y-2.5">
                         <img src="/public/images/categories/category5.png" alt="Category 5" class="size-full">
                         <p class="text-zinc-700 dark:text-white font-DanaDemiBold text-sm md:text-xl">قهوه ترک</p>
                     </a>
-                  </div>
+                </div>
             </div>
+        </section>
+        <section class="mt-20">
+            <div class="container">
+                <!-- Best Sellers Header -->
+                <div class="flex justify-between">
+                    <div class="flex items-end justify-between mb-5 md:mb-12">
+                        <div>
+                            <!-- Best Sellers title -->
+                            <h3 class="section-title">محصولات پر فروش</h3>
+                            <p class="section-subtitle">پیشنهاد قهوه خور ها ...</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-x-3 md:gap-x-[18px]">
+                        <div class="swiper-button-prev-custom">
+                            <svg class="size-[26px] -rotate-180">
+                                <use href="#chevron-left-mini"></use>
+                            </svg>
+                        </div>
+                        <div class="swiper-button-next-custom">
+                            <svg class="size-[26px] ">
+                                <use href="#chevron-left-mini"></use>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!-- Best Sellers Body -->
+                <div class="swiper">
+                    <!-- Additional required wrapper -->
+                    <div class="swiper-wrapper">
+                        <!-- Slides -->
+                        <div class="swiper-slide">
+                            <div class="bg-white dark:bg-zinc-700 shadow-normal rounded-2xl p-2 md:p-5">
+                                <!-- Box Header -->
+                                <div class="relative">
+                                    <span
+                                        class="absolute leading-[26px] md:leading-[35px] h-5 md:h-[30px] top-1 right-1 px-2.5 md:px-3.5 bg-orange-300 text-white dark:text-zinc-700 font-DanaDemiBold rounded-full">12%</span>
+                                    <img src="/public/images/products/p5.png" alt="p 1"
+                                        class="size-32 mx-auto md:size-max">
+                                </div>
+                                <!-- Box Main -->
+                                <!-- Box Title -->
+                                <h5
+                                    class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
+                                    قهوه
+                                    ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
+                                <!-- Box Prices -->
+                                <div class="flex items-center gap-x-2 md:gap-x-2.5">
+                                    <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
+                                        <span class="font-DanaDemiBold md:text-xl">154,000</span>
+                                        <span class="text-sm tracking-tighter">تومان</span>
+                                    </div>
+                                    <div class="offer">
+                                        <span class="font-DanaDemiBold md:text-xl">175,000</span>
+                                        <span class="text-sm tracking-tighter hidden xl:block">تومان</span>
+                                    </div>
+                                </div>
+                                <!-- Box Footer -->
+                                <div class="flex items-center justify-between mt-2.5">
+                                    <!-- Box Links -->
+                                    <div class="flex items-center gap-x-2.5 md:gap-x-3">
+                                        <!-- Box Basket Link -->
+                                        <span
+                                            class="size-[26px] md:size-9 flex-center rounded-full bg-gray-100 hover:bg-teal-600 hover:text-white dark:bg-zinc-800 hover:dark:bg-emerald-500 text-gray-400 transition-colors cursor-pointer">
+                                            <svg class="size-4 md:size-[22px]">
+                                                <use href="#Cart-Icon"></use>
+                                            </svg>
+                                        </span>
+                                        <!-- Box Comparison Link -->
+                                        <svg
+                                            class="size-4 md:size-6 text-gray-400 transition-colors cursor-pointer hover:text-teal-600 dark:hover:text-emerald-500">
+                                            <use href="#arrows-right-left"></use>
+                                        </svg>
+                                    </div>
+                                    <!-- Box Stars -->
+                                    <div class="flex items-center">
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="bg-white dark:bg-zinc-700 shadow-normal rounded-2xl p-2 md:p-5">
+                                <!-- Box Header -->
+                                <div class="relative">
+                                    <span
+                                        class="absolute leading-[26px] md:leading-[35px] h-5 md:h-[30px] top-1 right-1 px-2.5 md:px-3.5 bg-orange-300 text-white dark:text-zinc-700 font-DanaDemiBold rounded-full">12%</span>
+                                    <img src="/public/images/products/p6.png" alt="p 1"
+                                        class="size-32 mx-auto md:size-max">
+                                </div>
+                                <!-- Box Main -->
+                                <!-- Box Title -->
+                                <h5
+                                    class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
+                                    قهوه
+                                    ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
+                                <!-- Box Prices -->
+                                <div class="flex items-center gap-x-2 md:gap-x-2.5">
+                                    <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
+                                        <span class="font-DanaDemiBold md:text-xl">154,000</span>
+                                        <span class="text-sm tracking-tighter">تومان</span>
+                                    </div>
+                                    <div class="offer">
+                                        <span class="font-DanaDemiBold md:text-xl">175,000</span>
+                                        <span class="text-sm tracking-tighter hidden xl:block">تومان</span>
+                                    </div>
+                                </div>
+                                <!-- Box Footer -->
+                                <div class="flex items-center justify-between mt-2.5">
+                                    <!-- Box Links -->
+                                    <div class="flex items-center gap-x-2.5 md:gap-x-3">
+                                        <!-- Box Basket Link -->
+                                        <span
+                                            class="size-[26px] md:size-9 flex-center rounded-full bg-gray-100 hover:bg-teal-600 hover:text-white dark:bg-zinc-800 hover:dark:bg-emerald-500 text-gray-400 transition-colors cursor-pointer">
+                                            <svg class="size-4 md:size-[22px]">
+                                                <use href="#Cart-Icon"></use>
+                                            </svg>
+                                        </span>
+                                        <!-- Box Comparison Link -->
+                                        <svg
+                                            class="size-4 md:size-6 text-gray-400 transition-colors cursor-pointer hover:text-teal-600 dark:hover:text-emerald-500">
+                                            <use href="#arrows-right-left"></use>
+                                        </svg>
+                                    </div>
+                                    <!-- Box Stars -->
+                                    <div class="flex items-center">
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="bg-white dark:bg-zinc-700 shadow-normal rounded-2xl p-2 md:p-5">
+                                <!-- Box Header -->
+                                <div class="relative">
+                                    <span
+                                        class="absolute leading-[26px] md:leading-[35px] h-5 md:h-[30px] top-1 right-1 px-2.5 md:px-3.5 bg-orange-300 text-white dark:text-zinc-700 font-DanaDemiBold rounded-full">12%</span>
+                                    <img src="/public/images/products/p7.png" alt="p 1"
+                                        class="size-32 mx-auto md:size-max">
+                                </div>
+                                <!-- Box Main -->
+                                <!-- Box Title -->
+                                <h5
+                                    class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
+                                    قهوه
+                                    ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
+                                <!-- Box Prices -->
+                                <div class="flex items-center gap-x-2 md:gap-x-2.5">
+                                    <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
+                                        <span class="font-DanaDemiBold md:text-xl">154,000</span>
+                                        <span class="text-sm tracking-tighter">تومان</span>
+                                    </div>
+                                    <div class="offer">
+                                        <span class="font-DanaDemiBold md:text-xl">175,000</span>
+                                        <span class="text-sm tracking-tighter hidden xl:block">تومان</span>
+                                    </div>
+                                </div>
+                                <!-- Box Footer -->
+                                <div class="flex items-center justify-between mt-2.5">
+                                    <!-- Box Links -->
+                                    <div class="flex items-center gap-x-2.5 md:gap-x-3">
+                                        <!-- Box Basket Link -->
+                                        <span
+                                            class="size-[26px] md:size-9 flex-center rounded-full bg-gray-100 hover:bg-teal-600 hover:text-white dark:bg-zinc-800 hover:dark:bg-emerald-500 text-gray-400 transition-colors cursor-pointer">
+                                            <svg class="size-4 md:size-[22px]">
+                                                <use href="#Cart-Icon"></use>
+                                            </svg>
+                                        </span>
+                                        <!-- Box Comparison Link -->
+                                        <svg
+                                            class="size-4 md:size-6 text-gray-400 transition-colors cursor-pointer hover:text-teal-600 dark:hover:text-emerald-500">
+                                            <use href="#arrows-right-left"></use>
+                                        </svg>
+                                    </div>
+                                    <!-- Box Stars -->
+                                    <div class="flex items-center">
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="bg-white dark:bg-zinc-700 shadow-normal rounded-2xl p-2 md:p-5">
+                                <!-- Box Header -->
+                                <div class="relative">
+                                    <span
+                                        class="absolute leading-[26px] md:leading-[35px] h-5 md:h-[30px] top-1 right-1 px-2.5 md:px-3.5 bg-orange-300 text-white dark:text-zinc-700 font-DanaDemiBold rounded-full">12%</span>
+                                    <img src="/public/images/products/p8.png" alt="p 1"
+                                        class="size-32 mx-auto md:size-max">
+                                </div>
+                                <!-- Box Main -->
+                                <!-- Box Title -->
+                                <h5
+                                    class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
+                                    قهوه
+                                    ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
+                                <!-- Box Prices -->
+                                <div class="flex items-center gap-x-2 md:gap-x-2.5">
+                                    <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
+                                        <span class="font-DanaDemiBold md:text-xl">154,000</span>
+                                        <span class="text-sm tracking-tighter">تومان</span>
+                                    </div>
+                                    <div class="offer">
+                                        <span class="font-DanaDemiBold md:text-xl">175,000</span>
+                                        <span class="text-sm tracking-tighter hidden xl:block">تومان</span>
+                                    </div>
+                                </div>
+                                <!-- Box Footer -->
+                                <div class="flex items-center justify-between mt-2.5">
+                                    <!-- Box Links -->
+                                    <div class="flex items-center gap-x-2.5 md:gap-x-3">
+                                        <!-- Box Basket Link -->
+                                        <span
+                                            class="size-[26px] md:size-9 flex-center rounded-full bg-gray-100 hover:bg-teal-600 hover:text-white dark:bg-zinc-800 hover:dark:bg-emerald-500 text-gray-400 transition-colors cursor-pointer">
+                                            <svg class="size-4 md:size-[22px]">
+                                                <use href="#Cart-Icon"></use>
+                                            </svg>
+                                        </span>
+                                        <!-- Box Comparison Link -->
+                                        <svg
+                                            class="size-4 md:size-6 text-gray-400 transition-colors cursor-pointer hover:text-teal-600 dark:hover:text-emerald-500">
+                                            <use href="#arrows-right-left"></use>
+                                        </svg>
+                                    </div>
+                                    <!-- Box Stars -->
+                                    <div class="flex items-center">
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="bg-white dark:bg-zinc-700 shadow-normal rounded-2xl p-2 md:p-5">
+                                <!-- Box Header -->
+                                <div class="relative">
+                                    <span
+                                        class="absolute leading-[26px] md:leading-[35px] h-5 md:h-[30px] top-1 right-1 px-2.5 md:px-3.5 bg-orange-300 text-white dark:text-zinc-700 font-DanaDemiBold rounded-full">12%</span>
+                                    <img src="/public/images/products/p5.png" alt="p 1"
+                                        class="size-32 mx-auto md:size-max">
+                                </div>
+                                <!-- Box Main -->
+                                <!-- Box Title -->
+                                <h5
+                                    class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
+                                    قهوه
+                                    ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
+                                <!-- Box Prices -->
+                                <div class="flex items-center gap-x-2 md:gap-x-2.5">
+                                    <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
+                                        <span class="font-DanaDemiBold md:text-xl">154,000</span>
+                                        <span class="text-sm tracking-tighter">تومان</span>
+                                    </div>
+                                    <div class="offer">
+                                        <span class="font-DanaDemiBold md:text-xl">175,000</span>
+                                        <span class="text-sm tracking-tighter hidden xl:block">تومان</span>
+                                    </div>
+                                </div>
+                                <!-- Box Footer -->
+                                <div class="flex items-center justify-between mt-2.5">
+                                    <!-- Box Links -->
+                                    <div class="flex items-center gap-x-2.5 md:gap-x-3">
+                                        <!-- Box Basket Link -->
+                                        <span
+                                            class="size-[26px] md:size-9 flex-center rounded-full bg-gray-100 hover:bg-teal-600 hover:text-white dark:bg-zinc-800 hover:dark:bg-emerald-500 text-gray-400 transition-colors cursor-pointer">
+                                            <svg class="size-4 md:size-[22px]">
+                                                <use href="#Cart-Icon"></use>
+                                            </svg>
+                                        </span>
+                                        <!-- Box Comparison Link -->
+                                        <svg
+                                            class="size-4 md:size-6 text-gray-400 transition-colors cursor-pointer hover:text-teal-600 dark:hover:text-emerald-500">
+                                            <use href="#arrows-right-left"></use>
+                                        </svg>
+                                    </div>
+                                    <!-- Box Stars -->
+                                    <div class="flex items-center">
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="bg-white dark:bg-zinc-700 shadow-normal rounded-2xl p-2 md:p-5">
+                                <!-- Box Header -->
+                                <div class="relative">
+                                    <span
+                                        class="absolute leading-[26px] md:leading-[35px] h-5 md:h-[30px] top-1 right-1 px-2.5 md:px-3.5 bg-orange-300 text-white dark:text-zinc-700 font-DanaDemiBold rounded-full">12%</span>
+                                    <img src="/public/images/products/p6.png" alt="p 1"
+                                        class="size-32 mx-auto md:size-max">
+                                </div>
+                                <!-- Box Main -->
+                                <!-- Box Title -->
+                                <h5
+                                    class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
+                                    قهوه
+                                    ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
+                                <!-- Box Prices -->
+                                <div class="flex items-center gap-x-2 md:gap-x-2.5">
+                                    <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
+                                        <span class="font-DanaDemiBold md:text-xl">154,000</span>
+                                        <span class="text-sm tracking-tighter">تومان</span>
+                                    </div>
+                                    <div class="offer">
+                                        <span class="font-DanaDemiBold md:text-xl">175,000</span>
+                                        <span class="text-sm tracking-tighter hidden xl:block">تومان</span>
+                                    </div>
+                                </div>
+                                <!-- Box Footer -->
+                                <div class="flex items-center justify-between mt-2.5">
+                                    <!-- Box Links -->
+                                    <div class="flex items-center gap-x-2.5 md:gap-x-3">
+                                        <!-- Box Basket Link -->
+                                        <span
+                                            class="size-[26px] md:size-9 flex-center rounded-full bg-gray-100 hover:bg-teal-600 hover:text-white dark:bg-zinc-800 hover:dark:bg-emerald-500 text-gray-400 transition-colors cursor-pointer">
+                                            <svg class="size-4 md:size-[22px]">
+                                                <use href="#Cart-Icon"></use>
+                                            </svg>
+                                        </span>
+                                        <!-- Box Comparison Link -->
+                                        <svg
+                                            class="size-4 md:size-6 text-gray-400 transition-colors cursor-pointer hover:text-teal-600 dark:hover:text-emerald-500">
+                                            <use href="#arrows-right-left"></use>
+                                        </svg>
+                                    </div>
+                                    <!-- Box Stars -->
+                                    <div class="flex items-center">
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="bg-white dark:bg-zinc-700 shadow-normal rounded-2xl p-2 md:p-5">
+                                <!-- Box Header -->
+                                <div class="relative">
+                                    <span
+                                        class="absolute leading-[26px] md:leading-[35px] h-5 md:h-[30px] top-1 right-1 px-2.5 md:px-3.5 bg-orange-300 text-white dark:text-zinc-700 font-DanaDemiBold rounded-full">12%</span>
+                                    <img src="/public/images/products/p7.png" alt="p 1"
+                                        class="size-32 mx-auto md:size-max">
+                                </div>
+                                <!-- Box Main -->
+                                <!-- Box Title -->
+                                <h5
+                                    class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
+                                    قهوه
+                                    ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
+                                <!-- Box Prices -->
+                                <div class="flex items-center gap-x-2 md:gap-x-2.5">
+                                    <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
+                                        <span class="font-DanaDemiBold md:text-xl">154,000</span>
+                                        <span class="text-sm tracking-tighter">تومان</span>
+                                    </div>
+                                    <div class="offer">
+                                        <span class="font-DanaDemiBold md:text-xl">175,000</span>
+                                        <span class="text-sm tracking-tighter hidden xl:block">تومان</span>
+                                    </div>
+                                </div>
+                                <!-- Box Footer -->
+                                <div class="flex items-center justify-between mt-2.5">
+                                    <!-- Box Links -->
+                                    <div class="flex items-center gap-x-2.5 md:gap-x-3">
+                                        <!-- Box Basket Link -->
+                                        <span
+                                            class="size-[26px] md:size-9 flex-center rounded-full bg-gray-100 hover:bg-teal-600 hover:text-white dark:bg-zinc-800 hover:dark:bg-emerald-500 text-gray-400 transition-colors cursor-pointer">
+                                            <svg class="size-4 md:size-[22px]">
+                                                <use href="#Cart-Icon"></use>
+                                            </svg>
+                                        </span>
+                                        <!-- Box Comparison Link -->
+                                        <svg
+                                            class="size-4 md:size-6 text-gray-400 transition-colors cursor-pointer hover:text-teal-600 dark:hover:text-emerald-500">
+                                            <use href="#arrows-right-left"></use>
+                                        </svg>
+                                    </div>
+                                    <!-- Box Stars -->
+                                    <div class="flex items-center">
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="bg-white dark:bg-zinc-700 shadow-normal rounded-2xl p-2 md:p-5">
+                                <!-- Box Header -->
+                                <div class="relative">
+                                    <span
+                                        class="absolute leading-[26px] md:leading-[35px] h-5 md:h-[30px] top-1 right-1 px-2.5 md:px-3.5 bg-orange-300 text-white dark:text-zinc-700 font-DanaDemiBold rounded-full">12%</span>
+                                    <img src="/public/images/products/p8.png" alt="p 1"
+                                        class="size-32 mx-auto md:size-max">
+                                </div>
+                                <!-- Box Main -->
+                                <!-- Box Title -->
+                                <h5
+                                    class="h-10 md:h-14 mt-5 mb-2.5 text-zinc-700 dark:text-white font-DanaMedium text-sm md:text-xl line-clamp-2">
+                                    قهوه
+                                    ترک بن مانو مقدار 250 گرم خط دوم اسم طولانی</h5>
+                                <!-- Box Prices -->
+                                <div class="flex items-center gap-x-2 md:gap-x-2.5">
+                                    <div class="gap-x-1 text-teal-600 dark:text-emerald-500 whitespace-nowrap">
+                                        <span class="font-DanaDemiBold md:text-xl">154,000</span>
+                                        <span class="text-sm tracking-tighter">تومان</span>
+                                    </div>
+                                    <div class="offer">
+                                        <span class="font-DanaDemiBold md:text-xl">175,000</span>
+                                        <span class="text-sm tracking-tighter hidden xl:block">تومان</span>
+                                    </div>
+                                </div>
+                                <!-- Box Footer -->
+                                <div class="flex items-center justify-between mt-2.5">
+                                    <!-- Box Links -->
+                                    <div class="flex items-center gap-x-2.5 md:gap-x-3">
+                                        <!-- Box Basket Link -->
+                                        <span
+                                            class="size-[26px] md:size-9 flex-center rounded-full bg-gray-100 hover:bg-teal-600 hover:text-white dark:bg-zinc-800 hover:dark:bg-emerald-500 text-gray-400 transition-colors cursor-pointer">
+                                            <svg class="size-4 md:size-[22px]">
+                                                <use href="#Cart-Icon"></use>
+                                            </svg>
+                                        </span>
+                                        <!-- Box Comparison Link -->
+                                        <svg
+                                            class="size-4 md:size-6 text-gray-400 transition-colors cursor-pointer hover:text-teal-600 dark:hover:text-emerald-500">
+                                            <use href="#arrows-right-left"></use>
+                                        </svg>
+                                    </div>
+                                    <!-- Box Stars -->
+                                    <div class="flex items-center">
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                        <svg class="size-4 md:size-6 text-yellow-400">
+                                            <use href="#star"></use>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
         </section>
     </main>
 
     <div class="overlay"></div>
     <div class="container"></div>
     <script src="script/app.js"></script>
+    <script src="script/swiper-bundle.min.js"></script>
+    <script>
+      const swiper = new Swiper('.swiper', {
+        slidesPerView: 2,
+        spaceBetween: 14,
+         autoplay: {
+          delay: 2500,
+          disableOnInteraction: false,
+        },
+        loop: true,
+        breakpoints: {
+          640: {
+            slidesPerView: 3,
+            spaceBetween: 20,
+          },
+          1024: {
+            slidesPerView: 4,
+            spaceBetween: 20,
+          },
+        },
+        navigation: {
+          prevEl: '.swiper-button-next-custom',
+          nextEl: '.swiper-button-prev-custom',
+          
+        },
+      });
+    </script>
 </body>
 
 </html>
